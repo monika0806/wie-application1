@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+.pytest_cache/
+uploads/*
+processed/*
+instance/*
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/

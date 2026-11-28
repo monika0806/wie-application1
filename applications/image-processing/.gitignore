@@ -1,0 +1,21 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local application data
+instance/
+uploads/
+processed/
+*.sqlite3
+*.db
+
+# Frontend dependencies and generated build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
